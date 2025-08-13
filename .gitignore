@@ -1,0 +1,32 @@
+# Gradle
+.gradle/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Config local 
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# NDK / CMake
+.externalNativeBuild/
+.cxx/
+
+# Capturas y artefactos
+captures/
+*.apk
+*.ap_
+*.aab
+
+# Keystores
+*.jks
+*.keystore
+
+# Logs y SO
+*.log
+.DS_Store
+Thumbs.db
+/app/src/main/java/com/example/laboratorio4/MainActivity.kt
